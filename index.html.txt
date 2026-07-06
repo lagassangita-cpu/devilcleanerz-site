@@ -1,0 +1,309 @@
+export default function DevilCleanerzWebsite() {
+  return (
+    <div className="min-h-screen bg-neutral-950 text-gray-100 font-sans">
+
+      {/* HERO SECTION */}  
+      <section className="bg-gradient-to-br from-neutral-900 via-neutral-950 to-red-950 text-white py-20 px-6 border-b border-red-900/30">  
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">  
+          <div>  
+            {/* LOGO */}  
+            <img  
+              src="IMG_20260617_105948_365.webp"  
+              alt="Devil Cleanerz & Enterprises Logo"  
+              className="w-56 mb-6 filter drop-shadow-[0_0_15px_rgba(239,68,68,0.4)]"  
+            />  
+            
+            <h1 className="text-5xl md:text-6xl font-black tracking-tight leading-tight mb-6 uppercase">  
+              Dirt Has A <span className="text-red-500">New Enemy.</span>  
+            </h1>  
+            
+            <p className="text-xl mb-6 text-gray-400">  
+              Premium Deep Cleaning, Sofa, Bathroom & Complete Home Care for modern spaces across Mumbai. Elite service, ruthless on stains.
+            </p>  
+
+            <div className="flex flex-wrap gap-4">  
+              <a  
+                href="https://wa.me/917208901545?text=Hello%20Devil%20Cleanerz%2C%20I%20want%20to%20book%20a%20cleaning%20service"  
+                target="_blank"  
+                rel="noopener noreferrer"  
+                className="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-2xl font-bold shadow-lg transition-transform hover:-translate-y-0.5"  
+              >  
+                Chat on WhatsApp  
+              </a>  
+
+              <a  
+                href="tel:+917208901545"  
+                className="bg-white text-black hover:bg-gray-200 px-6 py-3 rounded-2xl font-bold shadow-lg transition-transform hover:-translate-y-0.5"  
+              >  
+                Call Now  
+              </a>  
+            </div>  
+          </div>  
+
+          <div className="relative">  
+            <div className="absolute inset-0 bg-gradient-to-r from-red-500 to-purple-600 rounded-3xl blur-xl opacity-20 animate-pulse"></div>
+            <img  
+              src="file_00000000297471faae0759301454b54c.png"  
+              alt="Devil Cleanerz Deep Cleaning Service"  
+              className="relative rounded-3xl shadow-2xl border border-neutral-800 object-cover w-full h-[450px]"  
+            />  
+          </div>  
+        </div>  
+      </section>  
+
+      {/* PRICING BANNER */}  
+      <section className="bg-gradient-to-r from-red-600 to-red-800 py-6 px-4 text-center shadow-[0_4px_20px_rgba(220,38,38,0.4)]">  
+        <div className="max-w-6xl mx-auto">  
+          <h2 className="text-3xl md:text-5xl font-extrabold text-white uppercase tracking-wider">  
+            🔥 Premium Flat Cleaning Packages 🔥  
+          </h2>  
+          <p className="text-red-100 text-lg md:text-xl mt-3 font-medium">  
+            Affordable Rates & Flawless Execution For Every Mumbai Home  
+          </p>  
+        </div>  
+      </section>  
+
+      {/* STRATEGIC FLAT PACKAGES */}  
+      <section className="py-20 px-6 bg-neutral-900">  
+        <div className="max-w-6xl mx-auto text-center">  
+          <h2 className="text-4xl font-extrabold mb-4 uppercase tracking-tight">  
+            Flat Deep Cleaning <span className="text-red-500">Packages</span>  
+          </h2>  
+          <p className="text-gray-400 mb-12 max-w-xl mx-auto">  
+            Fully transparent deep cleaning solutions tailored precisely to your apartment configuration.  
+          </p>  
+
+          <div className="grid md:grid-cols-3 gap-8">  
+            {[  
+              { title: "1 BHK Deep Clean", price: "₹3,499", image: "file_00000000c3247207b2a851e39e05dc76.png" },  
+              { title: "2 BHK Deep Clean", price: "₹4,499", image: "file_0000000071b072079b3ad393a3562bd3.png" },  
+              { title: "3 BHK Deep Clean", price: "₹5,799", image: "file_00000000297471faae0759301454b54c.png" },  
+            ].map((service, index) => (  
+              <div  
+                key={index}  
+                className="bg-neutral-950 rounded-3xl overflow-hidden shadow-xl border border-neutral-800 hover:border-red-500/50 transition duration-300 group"  
+              >  
+                <div className="overflow-hidden h-80 w-full">
+                  <img  
+                    src={service.image}  
+                    alt={service.title}  
+                    className="h-full w-full object-cover group-hover:scale-102 transition duration-500"  
+                  />  
+                </div>  
+                <div className="p-6 text-left border-t border-neutral-900">  
+                  <h3 className="text-2xl font-bold text-white group-hover:text-red-400 transition mb-2">  
+                    {service.title}  
+                  </h3>  
+                  <div className="flex justify-between items-center mt-4">
+                    <p className="text-red-500 text-2xl font-black tracking-wide">
+                      {service.price}
+                    </p>
+                    <a  
+                      href={`https://wa.me/917208901545?text=Hello%20Devil%20Cleanerz%2C%20I%20want%20to%20book%20the%20${encodeURIComponent(service.title)}`}
+                      target="_blank"  
+                      rel="noopener noreferrer"
+                      className="bg-neutral-900 hover:bg-red-950 text-white border border-neutral-800 hover:border-red-600 px-4 py-2 rounded-xl text-sm font-bold transition"
+                    >
+                      Book Pack
+                    </a>
+                  </div>
+                </div>  
+              </div>  
+            ))}  
+          </div>  
+        </div>  
+      </section>  
+
+      {/* WHY CHOOSE US */}  
+      <section className="py-20 px-6 bg-neutral-950 border-t border-neutral-900">  
+        <div className="max-w-6xl mx-auto">  
+          <h2 className="text-4xl font-extrabold text-center mb-12 uppercase tracking-tight">  
+            Why Choose <span className="text-red-500">Devil Cleanerz?</span>  
+          </h2>  
+
+          <div className="grid md:grid-cols-4 gap-8 text-center">  
+            {[  
+              "Heavy-Duty Industrial Equipment",  
+              "Transparent & Honest Pricing",  
+              "Dead-on-Time Execution",  
+              "Unmatched Premium Quality",  
+            ].map((item, index) => (  
+              <div  
+                key={index}  
+                className="p-8 rounded-3xl shadow-md bg-neutral-900 border border-neutral-800/60 flex flex-col justify-center items-center"  
+              >  
+                <div className="w-12 h-12 bg-red-500/10 rounded-2xl flex items-center justify-center mb-4 text-red-500 text-xl font-black">
+                  0{index + 1}
+                </div>
+                <h3 className="font-bold text-xl text-gray-200">  
+                  {item}  
+                </h3>  
+              </div>  
+            ))}  
+          </div>  
+        </div>  
+      </section>  
+
+      {/* DETAILED SERVICE OVERVIEW TRANSFORMATION */}  
+      <section className="py-20 px-6 bg-neutral-900">  
+        <div className="max-w-6xl mx-auto text-center">  
+          <h2 className="text-4xl font-extrabold mb-6 uppercase tracking-tight">  
+            Our Multi-BHK <span className="text-red-500">Package Inclusions</span>  
+          </h2>  
+          <p className="text-gray-400 mb-12">  
+            Every single package includes precision cleaning across Living Rooms, Bedrooms, Kitchens, Bathrooms, and Balconies.  
+          </p>  
+
+          <div className="grid md:grid-cols-2 gap-8">  
+            <img  
+              src="file_00000000c3247207b2a851e39e05dc76.png"  
+              alt="Devil Cleanerz 1 BHK Deep Cleaning Breakdown"  
+              className="rounded-3xl shadow-xl w-full border border-neutral-800 object-cover h-[400px]"  
+            />  
+            <img  
+              src="file_0000000071b072079b3ad393a3562bd3.png"  
+              alt="Devil Cleanerz 2 BHK Deep Cleaning Breakdown"  
+              className="rounded-3xl shadow-xl w-full border border-neutral-800 object-cover h-[400px]"  
+            />  
+          </div>  
+        </div>  
+      </section>  
+
+      {/* TESTIMONIALS */}  
+      <section className="py-20 px-6 bg-neutral-950">  
+        <div className="max-w-7xl mx-auto">  
+          <h2 className="text-4xl font-extrabold text-center mb-4 uppercase tracking-tight">  
+            Demolishing Dirt, <span className="text-red-500">Winning Hearts</span>  
+          </h2>  
+          <p className="text-gray-400 text-center mb-14">  
+            Trusted by households and corporate spaces all across Mumbai ✨  
+          </p>  
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">  
+            {[  
+              { review: "Very professional and swift service. The bathroom deep clean was absolutely top-notch. Completely flawless results!", name: "Rahul Sharma", place: "Powai" },  
+              { review: "Booked sofa sanitization and deep care. Extremely impressed. Team arrived exactly on time and worked cleanly.", name: "Sneha Patil", place: "Thane" },  
+              { review: "Amazing work by Devil Cleanerz. The kitchen grease and stubborn scaling are completely gone. Highly satisfied.", name: "Imran Khan", place: "Kurla" },  
+              { review: "Affordable rates given the phenomenal quality of the work. Our flat looks brand new.", name: "Priya Mehta", place: "Andheri" },  
+              { review: "Hardworking team that knows their craft. Handled our sofa cleaning thoroughly and got out old deep set stains.", name: "Akash Verma", place: "Ghatkopar" },  
+              { review: "Unmatched standard of clean. Beyond happy with how meticulous they were with every corner.", name: "Neha Joshi", place: "Navi Mumbai" },  
+            ].map((item, index) => (  
+              <div  
+                key={index}  
+                className="bg-neutral-900 p-8 rounded-3xl shadow-lg border border-neutral-800/80 flex flex-col justify-between"  
+              >  
+                <div>
+                  <div className="text-red-500 text-xl mb-4 tracking-widest">  
+                    ★★★★★  
+                  </div>  
+                  <p className="text-gray-300 text-lg leading-relaxed mb-6 italic">  
+                    "{item.review}"  
+                  </p>  
+                </div>
+                <div className="font-bold text-white text-sm tracking-wider uppercase border-t border-neutral-800 pt-4">  
+                  — {item.name}, <span className="text-red-500">{item.place}</span>  
+                </div>  
+              </div>  
+            ))}  
+          </div>  
+        </div>  
+      </section>  
+
+      {/* CTA SECTION */}  
+      <section className="py-20 px-6 bg-gradient-to-br from-red-950 via-neutral-950 to-neutral-950 text-white text-center border-t border-red-900/20">  
+        <div className="max-w-4xl mx-auto">  
+          <h2 className="text-5xl font-black mb-6 uppercase tracking-tight">  
+            Ready For A Spotless Home?  
+          </h2>  
+          <p className="text-xl mb-8 text-gray-400">  
+            Book an appointment with Devil Cleanerz & Enterprises right now. Clear schedule, superior results.
+          </p>  
+
+          <div className="flex flex-wrap justify-center gap-4">  
+            <a  
+              href="https://wa.me/917208901545?text=Hello%20Devil%20Cleanerz%2C%20I%20want%20to%20book%20a%20cleaning%20service"  
+              target="_blank"  
+              rel="noopener noreferrer"  
+              className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-2xl font-bold shadow-xl transition-all"  
+            >  
+              WhatsApp Us  
+            </a>  
+
+            <a  
+              href="tel:+917208901545"  
+              className="bg-red-600 hover:bg-red-700 px-8 py-4 rounded-2xl font-bold shadow-xl text-white transition-all"  
+            >  
+              Call +91 7208901545  
+            </a>  
+
+            <a  
+              href="https://www.instagram.com/devil_cleanerz?igsh=MXhjemYxa3Fld2lnMg=="  
+              target="_blank"  
+              rel="noopener noreferrer"  
+              className="bg-gradient-to-r from-purple-600 to-pink-600 hover:opacity-90 px-8 py-4 rounded-2xl font-bold shadow-xl text-white transition-all"  
+            >  
+              Follow @devil_cleanerz  
+            </a>  
+          </div>  
+        </div>  
+      </section>  
+
+      {/* FLOATING ACTION BUTTONS */}  
+      <a  
+        href="https://wa.me/917208901545?text=Hello%20Devil%20Cleanerz%2C%20I%20want%20to%20book%20a%20cleaning%20service"  
+        target="_blank"  
+        rel="noopener noreferrer"  
+        className="fixed bottom-6 right-6 bg-green-600 hover:bg-green-700 text-white px-5 py-4 rounded-full shadow-2xl z-50 font-bold tracking-wide transition-transform hover:scale-105"  
+      >  
+        WhatsApp Chat  
+      </a>  
+
+      <a  
+        href="https://www.instagram.com/devil_cleanerz?igsh=MXhjemYxa3Fld2lnMg=="  
+        target="_blank"  
+        rel="noopener noreferrer"  
+        className="fixed bottom-24 right-6 bg-gradient-to-r from-purple-600 to-pink-600 text-white p-4 rounded-full shadow-2xl z-50 font-bold transition-transform hover:scale-105"  
+        title="Follow us on Instagram"
+      >
+        📸 Insta
+      </a>  
+
+      {/* FOOTER */}  
+      <footer className="bg-black text-gray-500 py-12 px-6 text-center border-t border-neutral-900">  
+        <div className="flex flex-col items-center justify-center max-w-6xl mx-auto">  
+          <img  
+            src="IMG_20260617_105948_365.webp"  
+            alt="Devil Cleanerz & Enterprises Logo"  
+            className="w-32 mb-4 filter brightness-90"  
+          />  
+
+          <h3 className="text-2xl text-white font-black uppercase tracking-wider mb-2">  
+            Devil Cleanerz & Enterprises  
+          </h3>  
+          <p className="text-gray-400 font-medium">Relentless On Dirt. Flawless Living.</p>  
+
+          <div className="mt-6 space-y-1 text-sm">  
+            <p className="text-gray-300">📞 +91 7208901545</p>  
+            <p className="text-gray-300">
+              📸 Instagram:{" "}
+              <a 
+                href="https://www.instagram.com/devil_cleanerz?igsh=MXhjemYxa3Fld2lnMg==" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="text-red-400 hover:underline"
+              >
+                @devil_cleanerz
+              </a>
+            </p>  
+            <p className="text-gray-400">📍 Mumbai, Maharashtra, India</p>  
+          </div>  
+          
+          <p className="mt-8 text-xs text-neutral-600">
+            &copy; {new Date().getFullYear()} Devil Cleanerz & Enterprises. All rights reserved.
+          </p>
+        </div>  
+      </footer>  
+
+    </div>
+  );
+}
